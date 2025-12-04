@@ -1,0 +1,58 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Observation Text (Required) -->
+        <TextView
+            android:id="@+id/tvObservation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📝 Observation "
+            android:textSize="16sp"
+            android:textColor="#333"
+            android:textStyle="bold"/>
+
+        <!-- Observation Time (Required) -->
+        <TextView
+            android:id="@+id/tvObsTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⏰ Time "
+            android:layout_marginTop="4dp"
+            android:textColor="#555"
+            android:textSize="14sp"/>
+
+        <!-- Additional Comments (Optional) -->
+        <TextView
+            android:id="@+id/tvComments"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💬 Comments "
+            android:layout_marginTop="2dp"
+            android:textColor="#555"
+            android:textSize="14sp"/>
+
+        <!-- Buttons: Edit / Delete -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:weightSum="2">
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

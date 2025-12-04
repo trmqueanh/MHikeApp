@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">HikerManagementApp</string>
+
+    <!-- Difficulty Levels for Spinner -->
+    <string-array name="difficulty_levels">
+        <item>Easy</item>
+        <item>Moderate</item>
+        <item>Hard</item>
+        <item>Expert</item>
+    </string-array>
+
+
+    <!-- Optional: Texts for Toasts / Alerts -->
+    <string name="toast_fill_required">Please fill in all required fields!</string>
+    <string name="toast_length_number">Length must be a number!</string>
+    <string name="dialog_confirm_title">Confirm Hike Details</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="parking_available">Parking available</string>
+</resources>
